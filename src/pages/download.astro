@@ -1,0 +1,39 @@
+---
+import Base from "../layouts/Base.astro";
+const repo = "https://github.com/Korvetlia-Community/korvetlia-community";
+---
+<Base title="Download e instalação">
+  <h1>Download e instalação</h1>
+
+  <h2>Opção A — planilha (sem instalar nada)</h2>
+  <p>
+    No repositório do software, o arquivo <code>spreadsheet/ods/korvetlia-community.ods</code> é a
+    versão completa em planilha (LibreOffice Calc). Gere/atualize com:
+  </p>
+  <pre>{`python scripts/generate_spreadsheet.py   # gera ODS (principal) e XLSX`}</pre>
+  <p>Abra o ODS, comece pela aba <code>Configuracoes</code> e lance em <code>Fluxo_Caixa</code>.</p>
+
+  <h2>Opção B — aplicativo a partir do código-fonte</h2>
+  <pre>{`git clone ${repo}.git
+cd korvetlia-community
+python3 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\\Scripts\\activate
+pip install .
+python -m app.main               # banco local criado automaticamente`}</pre>
+  <p>Requisitos: Python 3.11 ou superior. Funciona 100% offline após a instalação.</p>
+
+  <h2>Releases oficiais</h2>
+  <p>
+    Artefatos empacotados (executáveis por plataforma, planilhas, wheel/sdist e hashes) são
+    publicados somente em tags oficiais, em
+    <a href={`${repo}/releases`}>GitHub Releases</a>, após testes completos no CI.
+    Se ainda não houver release para a sua plataforma, use as opções A/B acima — elas são completas
+    e sem limitação de recursos.
+  </p>
+
+  <h2>Backup dos seus dados</h2>
+  <p>
+    No aplicativo: <strong>Configurações → Backup ZIP completo</strong> (inclui manifesto SHA-256).
+    Não sincronize o banco SQLite por Dropbox/Drive — sincronize backups ZIP.
+  </p>
+</Base>

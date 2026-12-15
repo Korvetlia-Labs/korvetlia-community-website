@@ -1,0 +1,16 @@
+{
+  "name": "korvetlia-community-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Website oficial do Korvetlia Community — plataforma livre de gestão empresarial (MIT).",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^4.16.0"
+  }
+}

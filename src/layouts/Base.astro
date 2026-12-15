@@ -1,0 +1,59 @@
+---
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = "Korvetlia Community — gestão empresarial livre (MIT), offline-first: CRM, ERP, financeiro, calculadoras, templates, kits e planilha." } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const nav = [
+  ["Funcionalidades", `${base}/funcionalidades/`],
+  ["Download", `${base}/download/`],
+  ["Documentação", `${base}/documentacao/`],
+  ["FAQ", `${base}/faq/`],
+  ["Contribuir", `${base}/contribuir/`],
+  ["Código-fonte ↗", "https://github.com/Korvetlia-Community/korvetlia-community"],
+];
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#008F65" />
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <title>{title} · Korvetlia Community</title>
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap nav">
+        <a class="brand" href={`${base}/`}>
+          <span class="mark" aria-hidden="true">K</span>
+          <span>Korvetlia<br />Community</span>
+        </a>
+        <nav aria-label="Principal">
+          {nav.map(([label, href]) => <a href={href}>{label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        <p>
+          <strong>Korvetlia Community</strong> — Crescimento, colaboração, confiança e desenvolvimento coletivo.
+          Software livre sob <a href="https://github.com/Korvetlia-Community/korvetlia-community/blob/main/LICENSE">licença MIT</a>:
+          use, inclusive comercialmente, modifique e redistribua. Sem conta, sem telemetria, sem assinatura.
+        </p>
+        <p>
+          <a href="https://github.com/Korvetlia-Community/korvetlia-community">Software</a> ·
+          <a href="https://github.com/Korvetlia-Community/korvetlia-community-website">Este site</a> ·
+          <a href={`${base}/contribuir/`}>Apoio e doações (voluntário)</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

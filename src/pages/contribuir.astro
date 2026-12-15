@@ -1,0 +1,33 @@
+---
+import Base from "../layouts/Base.astro";
+const repo = "https://github.com/Korvetlia-Community/korvetlia-community";
+---
+<Base title="Contribuir e apoiar">
+  <h1>Contribuir e apoiar</h1>
+
+  <h2>Contribua com código, testes e conteúdo</h2>
+  <p>
+    Issues, correções, testes, documentação, novos templates e kits operacionais são bem-vindos.
+    Comece pelo <a href={`${repo}/blob/main/CONTRIBUTING.md`}>guia de contribuição</a>:
+  </p>
+  <pre>{`git clone ${repo}.git
+cd korvetlia-community
+pip install ".[dev,api]"
+ruff check . && pytest`}</pre>
+  <p>Contribuições aceitas são distribuídas sob a MIT, mantendo os direitos de cada autor(a) — sem cessão ou burocracia.</p>
+
+  <h2>Apoio financeiro (voluntário)</h2>
+  <p>
+    O Korvetlia Community é gratuito para todos — nenhuma funcionalidade depende de doações.
+    Se o projeto te ajuda e você quiser apoiar o desenvolvimento comunitário, use os canais
+    oficiais vinculados ao projeto quando estiverem configurados pelo mantenedor
+    (por exemplo, GitHub Sponsors na organização Korvetlia-Community no GitHub).
+    <strong>Nunca</strong> enviamos chaves Pix, contas ou links de pagamento não verificados neste site.
+  </p>
+
+  <h2>Segurança</h2>
+  <p>
+    Vulnerabilidades devem ser relatadas privadamente conforme a
+    <a href={`${repo}/blob/main/SECURITY.md`}>política de segurança</a> — nunca em issue pública.
+  </p>
+</Base>

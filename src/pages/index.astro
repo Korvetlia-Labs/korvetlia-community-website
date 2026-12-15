@@ -1,0 +1,53 @@
+---
+import Base from "../layouts/Base.astro";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+<Base title="Início">
+  <section class="hero">
+    <h1>Gestão empresarial livre, completa e offline-first.</h1>
+    <p>
+      CRM, ERP, financeiro, estoque, calculadoras profissionais, biblioteca de templates e kits —
+      e até uma planilha independente. Grátis e open source sob MIT, sem conta, sem servidor,
+      sem telemetria e sem limitação artificial de uso.
+    </p>
+    <a class="btn" href={`${base}/download/`}>Começar agora</a>
+    <a class="btn ghost" href={`${base}/funcionalidades/`}>Ver funcionalidades</a>
+  </section>
+
+  <div class="grid">
+    <article class="card">
+      <h3>Para quem é</h3>
+      <p>MEIs, autônomos, freelancers, prestadores de serviços, lojas, e-commerce, agências, consultores, oficinas, alimentação, locações e pequenas empresas.</p>
+    </article>
+    <article class="card">
+      <h3>Seus dados, suas regras</h3>
+      <p>Banco SQLite local, backup em ZIP com hash de integridade, exportação/importação validadas. Nada sai da sua máquina sem você mandar.</p>
+    </article>
+    <article class="card">
+      <h3>App + planilha</h3>
+      <p>Use o aplicativo desktop — ou a planilha ODS no LibreOffice Calc, sem instalar nada. Mesmas regras, mesmos conceitos, fórmulas auditáveis.</p>
+    </article>
+    <article class="card">
+      <h3>Licença MIT de verdade</h3>
+      <p>Use inclusive comercialmente, estude, modifique e redistribua. Sem chave de ativação, sem assinatura, sem upselling.</p>
+    </article>
+  </div>
+
+  <figure>
+    <img src={`${base}/screenshots/dashboard.png`} alt="Painel geral do Korvetlia Community mostrando saldos e projeção de caixa reais" style="width:100%;height:auto;border:1px solid var(--line);border-radius:14px;" />
+    <figcaption style="color:var(--muted);font-size:.9rem;margin-top:8px;">Painel geral do aplicativo (captura real, com dados mínimos de demonstração em banco temporário).</figcaption>
+  </figure>
+
+  <h2>Núcleo integrado</h2>
+  <p>
+    Clientes, produtos, vendas, estoque e financeiro compartilham os mesmos registros:
+    confirmar uma venda baixa o estoque e gera a conta a receber; pagamentos parciais,
+    transferências entre contas e estornos seguem regras financeiras corretas e testadas.
+  </p>
+  <pre>{`# clone e rode (Python 3.11+)
+git clone https://github.com/Korvetlia-Community/korvetlia-community.git
+cd korvetlia-community
+python3 -m venv .venv && source .venv/bin/activate
+pip install .
+python -m app.main`}</pre>
+</Base>

@@ -1,0 +1,39 @@
+---
+import Base from "../layouts/Base.astro";
+
+const modules = [
+  ["CRM", "Clientes, fornecedores, leads, empresas e pessoas; contatos, origem e etiquetas; oportunidades com pipeline por etapas e follow-ups."],
+  ["Produtos, serviços e estoque", "Catálogo com SKU, custo e preço; entradas, saídas e ajustes auditáveis; alerta de estoque mínimo."],
+  ["Vendas e compras", "Orçamentos, pedidos, ordens de serviço e vendas; compras de fornecedores — tudo integrado ao estoque e ao financeiro."],
+  ["Financeiro completo", "Contas a pagar/receber, baixas parciais, parcelamentos, transferências entre contas (nunca receita/despesa), estornos que preservam o histórico, projeção de caixa e controle de vencidos."],
+  ["Calculadoras", "Margem (≠ markup), preço por margem/markup, descontos, comissões, juros simples e compostos, financiamento Price, ponto de equilíbrio e projeção de fluxo — com Decimal e testes."],
+  ["Painel e relatórios", "Saldos, aberto a receber/pagar, fluxo mensal, vendas por cliente, despesas por categoria e melhores produtos — sempre de dados reais."],
+  ["Templates e kits", "Biblioteca original de modelos utilizáveis e kits por segmento (MEI, loja, oficina, agência, alimentação, locações…) com pesquisa, filtros e favoritos."],
+  ["Planilha ODS/XLSX", "Versão independente em planilha para LibreOffice Calc, sem macros: Painel, CRM, Vendas, Estoque, Financeiro, Fluxo de Caixa e Calculadoras."],
+];
+---
+<Base title="Funcionalidades">
+  <h1>Funcionalidades</h1>
+  <p>Tudo abaixo é funcionalidade real do software atual — sem telas vazias nem dados simulados.</p>
+  <div class="grid">
+    {modules.map(([name, desc]) => (
+      <article class="card"><h3>{name}</h3><p>{desc}</p></article>
+    ))}
+  </div>
+
+  <h2>Plataformas e distribuição</h2>
+  <p>
+    O núcleo roda em Python 3.11+ (Linux, Windows e macOS) a partir do código-fonte, e a planilha
+    roda em qualquer sistema com LibreOffice. Builds executáveis empacotados são gerados pelo CI
+    do repositório somente em releases oficiais — confira a disponibilidade real por plataforma
+    em <a href="https://github.com/Korvetlia-Community/korvetlia-community/releases">Releases</a> e no
+    <a href="https://github.com/Korvetlia-Community/korvetlia-community/blob/main/docs/ROADMAP.md">roadmap</a>.
+    Nenhuma plataforma é anunciada como suportada sem build validado.
+  </p>
+
+  <h2>Privacidade por padrão</h2>
+  <p>
+    Sem telemetria, rastreadores, publicidade, conta ou servidor obrigatório. Veja
+    <a href="https://github.com/Korvetlia-Community/korvetlia-community/blob/main/docs/SECURITY_PRIVACY.md">Segurança e privacidade</a>.
+  </p>
+</Base>
