@@ -52,3 +52,9 @@ Data: 2026-12-15 · Escopo: auditoria sobre o commit `e37b29d`, sem push/deploy
 2. Push + ativação do GitHub Pages pelo proprietário (autorização expressa necessária).
 3. Primeira release do software para o link de releases deixar de ser índice vazio.
 4. Teste em dispositivos reais (responsividade/acessibilidade assistiva) — apenas revisão de código/HTML até aqui.
+
+## Adendo de publicação (2026-12-15)
+
+- GitHub Pages **habilitado** via API (`build_type=workflow`): https://korvetlia-community.github.io/korvetlia-community-website/
+- A primeira execução do deploy falhou apenas porque o workflow disparou antes da habilitação
+  (`configure-pages` recebeu 404); após habilitar, a execução foi re-disparada e acompanhada.
