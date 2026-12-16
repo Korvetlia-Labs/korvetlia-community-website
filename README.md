@@ -3,7 +3,7 @@
 Site oficial do **Korvetlia Community** (software livre de gestão empresarial, MIT).
 Tecnologia: **Astro** (site estático, sem backend) publicado no **GitHub Pages**.
 
-- Repositório do software: https://github.com/Korvetlia-Community/korvetlia-community
+- Repositório do software: https://github.com/Korvetlia-Labs/korvetlia-community
 - Este repositório é **independente** do software (Git, histórico e workflow próprios).
 
 ## Desenvolvimento
