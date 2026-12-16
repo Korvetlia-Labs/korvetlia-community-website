@@ -19,7 +19,7 @@ npm run preview  # pré-visualiza o build
 
 Push na `main` publica via GitHub Actions (`.github/workflows/deploy.yml`, Actions fixadas por SHA).
 
-**URL publicada:** https://korvetlia-community.github.io/korvetlia-community-website/
+**URL publicada:** https://korvetlia-labs.github.io/korvetlia-community-website/
 (Pages habilitado com fonte **GitHub Actions**; `base` do Astro = `/korvetlia-community-website`.)
 
 ## Identidade visual
