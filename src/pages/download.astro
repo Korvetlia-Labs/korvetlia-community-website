@@ -35,8 +35,11 @@ python -m app.main               # banco local criado automaticamente`}</pre>
   <table>
     <thead><tr><th>Sistema</th><th>Disponível</th><th>Detalhe</th></tr></thead>
     <tbody>
-      <tr><td>Linux x86_64</td><td>Sim — v0.1.0</td><td>Executável autocontido na release; pacotes DEB/RPM/AppImage na v0.2.0</td></tr>
-      <tr><td>Linux ARM64 · Windows · macOS · Android · iOS</td><td>Em validação</td><td>Builds em andamento nos workflows do repositório do software; nenhum download é anunciado antes da evidência</td></tr>
+      <tr><td>Linux x86_64</td><td>Sim — v0.2.0</td><td>Executável, AppImage, DEB, RPM e TAR.GZ na release oficial</td></tr>
+      <tr><td>Linux ARM64</td><td>Sim — v0.2.0</td><td>AppImage, DEB, RPM e TAR.GZ na release oficial</td></tr>
+      <tr><td>Windows x64</td><td>Sim — v0.2.0</td><td>ZIP portátil na release oficial (instalador não assinado)</td></tr>
+      <tr><td>Windows ARM64</td><td>Não</td><td>Bloqueado por dependência upstream do Kivy (sem wheel ARM64)</td></tr>
+      <tr><td>macOS · Android · iOS</td><td>Em validação</td><td>Builds em andamento; nenhum download é anunciado antes da evidência</td></tr>
       <tr><td>Planilha (qualquer sistema com LibreOffice)</td><td>Sim</td><td>ODS principal + XLSX, sem macros — opção A acima</td></tr>
     </tbody>
   </table>
