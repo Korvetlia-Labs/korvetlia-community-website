@@ -40,3 +40,5 @@ code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 pre { background: #0e1512; color: #d9f5e8; padding: 16px; border-radius: 10px; overflow-x: auto; }
 footer.site { border-top: 1px solid var(--line); background: var(--surface); color: var(--muted); padding: 26px 0; font-size: .92rem; }
 @media (max-width: 640px) { .hero { padding: 30px 20px; } }
+
+.brand-img { width: 42px; height: 42px; object-fit: contain; }
