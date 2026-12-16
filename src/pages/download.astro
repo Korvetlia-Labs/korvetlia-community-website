@@ -33,6 +33,7 @@ python -m app.main               # banco local criado automaticamente`}</pre>
       <tr><td><a href={`${repo}/releases/download/v0.2.0/korvetlia-community-0.2.0-linux-arm64.deb`}>DEB</a></td><td>Linux (Debian/Ubuntu) · ARM64</td></tr>
       <tr><td><a href={`${repo}/releases/download/v0.2.0/korvetlia-community-0.2.0-linux-arm64.rpm`}>RPM</a></td><td>Linux (Fedora/openSUSE) · ARM64</td></tr>
       <tr><td><a href={`${repo}/releases/download/v0.2.0/korvetlia-community-0.2.0-windows-x64-setup.exe`}>Instalador EXE</a> · <a href={`${repo}/releases/download/v0.2.0/korvetlia-community-0.2.0-windows-x64.zip`}>ZIP portátil</a></td><td>Windows · x64</td></tr>
+      <tr><td><a href={`${repo}/releases/download/v0.2.0/korvetlia-community-0.2.0-macos-arm64.dmg`}>DMG</a> · <a href={`${repo}/releases/download/v0.2.0/korvetlia-community-0.2.0-macos-arm64.pkg`}>PKG</a> · <a href={`${repo}/releases/download/v0.2.0/korvetlia-community-0.2.0-macos-arm64.zip`}>ZIP</a></td><td>macOS · Apple Silicon (ARM64)</td></tr>
       <tr><td><a href={`${repo}/releases/download/v0.2.0/korvetlia-community.ods`}>Planilha ODS</a> · <a href={`${repo}/releases/download/v0.2.0/korvetlia-community.xlsx`}>XLSX</a></td><td>Qualquer sistema com LibreOffice/Excel</td></tr>
       <tr><td><a href={`${repo}/releases/download/v0.2.0/SHA256SUMS.txt`}>SHA256SUMS.txt</a></td><td>Checksums de todos os arquivos</td></tr>
     </tbody>
@@ -60,7 +61,9 @@ python -m app.main               # banco local criado automaticamente`}</pre>
       <tr><td>Linux ARM64</td><td>Sim — v0.2.0</td><td>AppImage, DEB, RPM e TAR.GZ na release oficial</td></tr>
       <tr><td>Windows x64</td><td>Sim — v0.2.0</td><td>ZIP portátil na release oficial (instalador não assinado)</td></tr>
       <tr><td>Windows ARM64</td><td>Não</td><td>Bloqueado por dependência upstream do Kivy (sem wheel ARM64)</td></tr>
-      <tr><td>macOS · Android · iOS</td><td>Em validação</td><td>Builds em andamento; nenhum download é anunciado antes da evidência</td></tr>
+      <tr><td>macOS ARM64</td><td>Sim — v0.2.0</td><td>DMG, PKG e ZIP (.app assinado ad-hoc; remova a quarentena se o Gatekeeper bloquear)</td></tr>
+      <tr><td>macOS Intel/Universal2</td><td>Não</td><td>Runner Intel indisponível no GitHub Actions</td></tr>
+      <tr><td>Android · iOS</td><td>Em validação</td><td>Android bloqueado por dependência upstream; iOS requer certificados Apple</td></tr>
       <tr><td>Planilha (qualquer sistema com LibreOffice)</td><td>Sim</td><td>ODS principal + XLSX, sem macros — opção A acima</td></tr>
     </tbody>
   </table>
