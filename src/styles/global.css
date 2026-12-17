@@ -39,6 +39,18 @@ th { background: var(--primary); color: #fff; }
 code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 pre { background: #0e1512; color: #d9f5e8; padding: 16px; border-radius: 10px; overflow-x: auto; }
 footer.site { border-top: 1px solid var(--line); background: var(--surface); color: var(--muted); padding: 26px 0; font-size: .92rem; }
-@media (max-width: 640px) { .hero { padding: 30px 20px; } }
-
 .brand-img { width: 42px; height: 42px; object-fit: contain; }
+img { max-width: 100%; height: auto; }
+
+@media (max-width: 640px) {
+  main { padding: 24px 0 50px; }
+  .hero { padding: 30px 20px; }
+  .nav { gap: 10px; }
+  .nav nav { margin-left: 0; gap: 10px; }
+  .nav nav a { font-size: .95rem; }
+  /* tabelas largas rolam horizontalmente em vez de estourar a página */
+  table { display: block; overflow-x: auto; }
+  th, td { white-space: normal; }
+  pre { font-size: .85rem; }
+  .btn { margin-bottom: 8px; }
+}
