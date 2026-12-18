@@ -42,9 +42,14 @@ python -m app.main               # ou: korvetlia-community`}</pre>
     </tbody>
   </table>
   <p>
-    Requisitos: Linux com glibc/GTK compatível (AppImage dispensa instalação), Windows 10+ x64 ou
-    macOS Apple Silicon. Não há telemetria e o funcionamento é offline após a instalação.
-    Pacotes não assinados: no Windows o SmartScreen e no macOS o Gatekeeper podem avisar.
+    Requisitos: Linux x86_64/ARM64 (AppImage dispensa instalação; DEB/RPM/TAR.GZ disponíveis),
+    Windows 10+ x64/ARM64, macOS 12+ (Intel, Apple Silicon ou Universal2) e Android 5.0+
+    (APK release assinado com chave própria do projeto; AAB para Google Play). Não há telemetria e
+    o funcionamento é offline após a instalação. Pacotes desktop não usam certificado comercial de
+    assinatura: no Windows o SmartScreen pode avisar (use “Mais informações → Executar assim
+    mesmo” após conferir o SHA-256) e no macOS use clique direito → Abrir ou Ajustes → Privacidade
+    e Segurança → Abrir mesmo assim — nunca desative o Gatekeeper globalmente. No Android, ative
+    “Instalar apps desconhecidos” para instalar o APK. Guia completo: docs/INSTALL.md.
   </p>
 
   <h2>Releases oficiais</h2>
