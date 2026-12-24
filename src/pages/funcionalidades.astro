@@ -6,6 +6,7 @@ const modules = [
   ["Produtos, serviços e estoque", "Catálogo com SKU, custo e preço; entradas, saídas e ajustes auditáveis; estoque mínimo e máximo, localização e código de barras; lotes com validade e alertas de vencimento; valorização gerencial."],
   ["Vendas, orçamentos e compras", "Orçamentos, pedidos, ordens de serviço e vendas com conversão única (orçamento → pedido → venda/OS), comissão por vendedor e metas mensais; compras de fornecedores integradas ao estoque e ao financeiro."],
   ["Financeiro completo", "Contas a pagar/receber, baixas parciais, parcelamentos, recorrências, transferências entre contas (nunca receita/despesa), estornos que preservam o histórico, conciliação, encargos de atraso, projeção de caixa, DRE gerencial por competência e fechamento/reabertura de período."],
+  ["Administração e governança", "Empresas, filiais, departamentos, unidades organizacionais, centros de custo e configurações por empresa; usuários locais com senha em PBKDF2, perfis e permissões por módulo/operação, bloqueio por tentativas, sessões locais, empresa ativa isolada por padrão e auditoria com ator e hash encadeado (somente inserção)."],
   ["Projetos e tarefas", "Projetos com tarefas, prioridade, subtarefas, prazos, responsáveis, conclusão com data e alerta de tarefas vencidas."],
   ["Documentos e anexos", "Anexos locais vinculados a clientes, contratos, vendas, compras, projetos e produtos; hash SHA-256, limite por arquivo, exportação segura sem sobrescrita e exclusão auditada."],
   ["Calculadoras", "Margem (≠ markup), preço por margem/markup, descontos, comissões, juros simples e compostos, financiamento Price, ponto de equilíbrio e projeção de fluxo — com Decimal e testes."],
@@ -17,7 +18,7 @@ const modules = [
 ---
 <Base title="Funcionalidades">
   <h1>Funcionalidades</h1>
-  <p>Tudo abaixo é funcionalidade real do software atual — sem telas vazias nem dados simulados. Os itens mais recentes (histórico de pipeline, lotes/validade, documentos, metas, DRE, fechamento e conversão de orçamento) estão no <code>main</code> (esquema 5, v0.7.0 em preparação) e serão empacotados na próxima release oficial.</p>
+  <p>Tudo abaixo é funcionalidade real do software atual — sem telas vazias nem dados simulados. Os itens mais recentes (histórico de pipeline, lotes/validade, documentos, metas, DRE, fechamento, conversão de orçamento e administração com usuários/permissões/isolamento por empresa) estão no <code>main</code> (esquema 6, v0.7.0 em preparação) e serão empacotados na próxima release oficial.</p>
   <div class="grid">
     {modules.map(([name, desc]) => (
       <article class="card"><h3>{name}</h3><p>{desc}</p></article>
