@@ -3,8 +3,8 @@ import Base from "../layouts/Base.astro";
 
 const modules = [
   ["CRM", "Clientes, fornecedores, leads, empresas e pessoas; contatos, origem e etiquetas; oportunidades com pipeline por etapas, histórico de movimentação, previsão ponderada e follow-ups."],
-  ["Produtos, serviços e estoque", "Catálogo com SKU, custo e preço; entradas, saídas e ajustes auditáveis; estoque mínimo e máximo, localização e código de barras; lotes com validade e alertas de vencimento; valorização gerencial."],
-  ["Vendas, orçamentos e compras", "Orçamentos, pedidos, ordens de serviço e vendas com conversão única (orçamento → pedido → venda/OS), comissão por vendedor e metas mensais; compras de fornecedores integradas ao estoque e ao financeiro."],
+  ["Produtos, serviços e estoque", "Catálogo com SKU, custo e preço; entradas, saídas e ajustes auditáveis; estoque mínimo e máximo, localização e código de barras; lotes com validade e alertas de vencimento; valorização gerencial; múltiplos depósitos com saldo por local, transferências internas neutras e custo médio ponderado."],
+  ["Vendas, orçamentos e compras", "Orçamentos, pedidos, ordens de serviço e vendas com conversão única (orçamento → pedido → venda/OS), comissão por vendedor e metas mensais; compras avançadas com requisição, cotações por fornecedor, comparação, aprovação, pedido, recebimento parcial/total integrado ao estoque/depósito e ao financeiro."],
   ["Financeiro completo", "Contas a pagar/receber, baixas parciais, parcelamentos, recorrências, transferências entre contas (nunca receita/despesa), estornos que preservam o histórico, conciliação, encargos de atraso, projeção de caixa, DRE gerencial por competência e fechamento/reabertura de período."],
   ["Administração e governança", "Empresas, filiais, departamentos, unidades organizacionais, centros de custo e configurações por empresa; usuários locais com senha em PBKDF2, perfis e permissões por módulo/operação, bloqueio por tentativas, sessões locais, empresa ativa isolada por padrão e auditoria com ator e hash encadeado (somente inserção)."],
   ["Projetos e tarefas", "Projetos com tarefas, prioridade, subtarefas, prazos, responsáveis, conclusão com data e alerta de tarefas vencidas."],
@@ -18,7 +18,7 @@ const modules = [
 ---
 <Base title="Funcionalidades">
   <h1>Funcionalidades</h1>
-  <p>Tudo abaixo é funcionalidade real do software atual — sem telas vazias nem dados simulados. Os itens mais recentes (histórico de pipeline, lotes/validade, documentos, metas, DRE, fechamento, conversão de orçamento e administração com usuários/permissões/isolamento por empresa) estão no <code>main</code> (esquema 6, v0.7.0 em preparação) e serão empacotados na próxima release oficial.</p>
+  <p>Tudo abaixo é funcionalidade real do software atual — sem telas vazias nem dados simulados. Os itens mais recentes (histórico de pipeline, lotes/validade, documentos, metas, DRE, fechamento, conversão de orçamento, administração com usuários/permissões/isolamento por empresa, múltiplos depósitos/transferências e compras avançadas com cotações e recebimento parcial) estão no <code>main</code> (esquema 7, v0.7.0 em preparação) e serão empacotados na próxima release oficial.</p>
   <div class="grid">
     {modules.map(([name, desc]) => (
       <article class="card"><h3>{name}</h3><p>{desc}</p></article>
