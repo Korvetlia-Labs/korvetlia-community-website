@@ -111,7 +111,7 @@ export const current = {
 
 export const history = [
   { tag: "v0.7.0", date: "2026-12-24", note: "administração multiempresa/RBAC, compras/depósitos, CRM comercial/propostas, financeiro avançado, design system, auditoria e builds multiplataforma" },
-  { tag: "v0.6.0", date: "2026-12-18", note: "exportação .md em lote corrigida, auditoria integral (integridade/segurança), benchmarking MIT, IPA iOS não assinado e paridade das calculadoras" },
+  { tag: "v0.6.0", date: "2026-12-18", note: "exportação .md em lote corrigida, auditoria integral (integridade/segurança), benchmarking MIT, IPA iOS não assinado e calculadoras alinhadas à planilha" },
   { tag: "v0.4.0", date: "2026-12-17", note: "templates editáveis, exportação universal (ODS/XLSX/CSV/PDF/MD/JSON) e AppImage corrigido" },
   { tag: "v0.3.0", date: "2026-12-17", note: "interface responsiva, 17 seções, revisão de segurança, macOS Intel/Universal2 e wheel completo" },
   { tag: "v0.2.0", date: "2026-12-16", note: "planilha de 29 abas, identidade visual oficial, macOS Apple Silicon e instalador Windows" },

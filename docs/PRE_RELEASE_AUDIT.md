@@ -18,7 +18,7 @@ Data: 2026-12-15 · Escopo: auditoria sobre o commit `e37b29d`, sem push/deploy
 | Funcionalidades | Módulos reais do software (inclui atividades/contratos/recorrências), sem prometer plataformas não validadas |
 | Download | Planilha ODS e instalação via código-fonte; releases apenas como link ao índice oficial (vazio até a primeira release autorizada) |
 | Documentação | Links para docs reais do repositório do software (guia, arquitetura, modelo de dados, segurança, roadmap, changelog, licença) |
-| FAQ | Respostas alinhadas ao comportamento real (margem≠markup, backup, diferença para o Suite) |
+| FAQ | Respostas alinhadas ao comportamento real (margem≠markup, backup, identidade e licenciamento) |
 | Contribuir/Apoiar | Guia de contribuição real; **nenhum** link/conta de doação inventado — apoio descrito como voluntário e condicionado a canal oficial do mantenedor |
 
 ## 3. Verificações executadas

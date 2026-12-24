@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import { current } from "../data/releases.js";
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 ---
 <Base title="Início">
@@ -56,19 +57,23 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
       <img src={`${base}/screenshots/purchasing.png`} alt="Tela de compras avançadas com requisições, cotações e recebimento parcial" style="width:100%;height:auto;border:1px solid var(--line);border-radius:12px;" />
       <figcaption style="color:var(--muted);font-size:.85rem;margin-top:6px;">Compras avançadas — requisição, cotação, comparação e recebimento.</figcaption>
     </figure>
+    <figure>
+      <img src={`${base}/screenshots/support.png`} alt="Tela de atendimento, automações, agenda e orçamento gerencial" style="width:100%;height:auto;border:1px solid var(--line);border-radius:12px;" />
+      <figcaption style="color:var(--muted);font-size:.85rem;margin-top:6px;">Atendimento e automações — chamados, notificações locais, agenda e orçamento gerencial.</figcaption>
+    </figure>
   </div>
 
-  <h2>Evolução contínua (em desenvolvimento na branch main)</h2>
+  <h2>Versão publicada e evolução contínua</h2>
   <p>
-    A versão <strong>0.7.0</strong> em preparação adiciona histórico de etapas e previsão ponderada no CRM,
-    lotes de estoque com validade e localização, gestão documental local, metas de vendas, DRE gerencial
-    por competência, fechamento financeiro, conversão de orçamento/pedido em venda, tarefas com prioridade
-    e subtarefas, administração multiempresa com usuários locais, perfis/permissões, sessões seguras
-    e auditoria com hash encadeado, múltiplos depósitos com transferências internas, custo médio
-    ponderado, compras avançadas com requisições/cotações/aprovação/recebimento parcial, CRM comercial
-    com pipeline configurável, propostas versionadas e tabelas de preço, e financeiro avançado com baixas
-    ajustadas, rateios por centro de custo e DRE por centro. As releases empacotadas continuam sendo publicadas somente após os
-    builds e testes oficiais de cada plataforma.
+    A versão estável publicada é a <strong>{current.tag}</strong>, com pacotes para as plataformas validadas e
+    planilha independente. O código em <code>main</code> já avança na <strong>v0.8.0</strong> (esquema 11),
+    adicionando campos personalizados por entidade e empresa, atendimento com chamados e interações,
+    automações locais com notificações deduplicadas, agenda integrada e orçamento financeiro gerencial
+    (planejado × realizado), além de toda a base CRM/ERP já presente na v0.7.0 — histórico de pipeline,
+    lotes e validade, documentos locais, metas, DRE gerencial, fechamento financeiro, administração
+    multiempresa com RBAC e auditoria encadeada, múltiplos depósitos, compras avançadas, pipeline
+    comercial configurável, propostas versionadas e financeiro avançado. Novos pacotes só são
+    publicados após builds e testes oficiais de cada plataforma.
   </p>
 
   <h2>Núcleo integrado</h2>
