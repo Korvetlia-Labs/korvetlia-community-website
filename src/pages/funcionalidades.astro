@@ -2,19 +2,22 @@
 import Base from "../layouts/Base.astro";
 
 const modules = [
-  ["CRM", "Clientes, fornecedores, leads, empresas e pessoas; contatos, origem e etiquetas; oportunidades com pipeline por etapas e follow-ups."],
-  ["Produtos, serviços e estoque", "Catálogo com SKU, custo e preço; entradas, saídas e ajustes auditáveis; alerta de estoque mínimo."],
-  ["Vendas e compras", "Orçamentos, pedidos, ordens de serviço e vendas; compras de fornecedores — tudo integrado ao estoque e ao financeiro."],
-  ["Financeiro completo", "Contas a pagar/receber, baixas parciais, parcelamentos, transferências entre contas (nunca receita/despesa), estornos que preservam o histórico, projeção de caixa e controle de vencidos."],
+  ["CRM", "Clientes, fornecedores, leads, empresas e pessoas; contatos, origem e etiquetas; oportunidades com pipeline por etapas, histórico de movimentação, previsão ponderada e follow-ups."],
+  ["Produtos, serviços e estoque", "Catálogo com SKU, custo e preço; entradas, saídas e ajustes auditáveis; estoque mínimo e máximo, localização e código de barras; lotes com validade e alertas de vencimento; valorização gerencial."],
+  ["Vendas, orçamentos e compras", "Orçamentos, pedidos, ordens de serviço e vendas com conversão única (orçamento → pedido → venda/OS), comissão por vendedor e metas mensais; compras de fornecedores integradas ao estoque e ao financeiro."],
+  ["Financeiro completo", "Contas a pagar/receber, baixas parciais, parcelamentos, recorrências, transferências entre contas (nunca receita/despesa), estornos que preservam o histórico, conciliação, encargos de atraso, projeção de caixa, DRE gerencial por competência e fechamento/reabertura de período."],
+  ["Projetos e tarefas", "Projetos com tarefas, prioridade, subtarefas, prazos, responsáveis, conclusão com data e alerta de tarefas vencidas."],
+  ["Documentos e anexos", "Anexos locais vinculados a clientes, contratos, vendas, compras, projetos e produtos; hash SHA-256, limite por arquivo, exportação segura sem sobrescrita e exclusão auditada."],
   ["Calculadoras", "Margem (≠ markup), preço por margem/markup, descontos, comissões, juros simples e compostos, financiamento Price, ponto de equilíbrio e projeção de fluxo — com Decimal e testes."],
-  ["Painel e relatórios", "Saldos, aberto a receber/pagar, fluxo mensal, vendas por cliente, despesas por categoria e melhores produtos — sempre de dados reais."],
-  ["Templates e kits", "Biblioteca original de modelos utilizáveis e kits por segmento (MEI, loja, oficina, agência, alimentação, locações…) com pesquisa, filtros e favoritos."],
+  ["Painel e relatórios", "Saldos, aberto a receber/pagar, fluxo mensal, vendas por cliente, despesas por categoria, melhores produtos, DRE por competência, metas, pipeline ponderado e valor do estoque — sempre de dados reais."],
+  ["Templates e kits", "Biblioteca original de modelos utilizáveis e kits por segmento (MEI, loja, oficina, agência, alimentação, locações…) com pesquisa, filtros, favoritos e cópias editáveis."],
   ["Planilha ODS/XLSX", "Versão independente em planilha para LibreOffice Calc, sem macros: Painel, CRM, Vendas, Estoque, Financeiro, Fluxo de Caixa e Calculadoras."],
+  ["Dados e privacidade", "SQLite local com migrações versionadas, backup/restauração validados (ZIP + SHA-256), importação CSV/JSON/ODS/XLSX/XML/OFX e exportação universal ODS/XLSX/CSV/PDF/Markdown/JSON."],
 ];
 ---
 <Base title="Funcionalidades">
   <h1>Funcionalidades</h1>
-  <p>Tudo abaixo é funcionalidade real do software atual — sem telas vazias nem dados simulados.</p>
+  <p>Tudo abaixo é funcionalidade real do software atual — sem telas vazias nem dados simulados. Os itens mais recentes (histórico de pipeline, lotes/validade, documentos, metas, DRE, fechamento e conversão de orçamento) estão no <code>main</code> (esquema 5, v0.7.0 em preparação) e serão empacotados na próxima release oficial.</p>
   <div class="grid">
     {modules.map(([name, desc]) => (
       <article class="card"><h3>{name}</h3><p>{desc}</p></article>
